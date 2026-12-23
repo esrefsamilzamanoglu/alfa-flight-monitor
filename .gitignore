@@ -1,0 +1,36 @@
+# Local environments and downloaded inputs
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+/vendor/
+/weights/
+/feasibility/
+*.whl
+*.pt
+*.npz
+*.log
+*.part
+*.zip
+!/Supplementary_Data.zip
+
+# Generated telemetry and output
+/replay/
+/article/results/
+/article/journal/analysis/
+/article/journal/build/
+/article/journal/manuscript/
+/article/alfa/data/
+/article/alfa/*.csv
+!/article/alfa/manifest.csv
+!/article/alfa/decision_grid.csv
+!/article/alfa/fault_intervals.csv
+/article/alfa/*.json
+/article/alfa/*.sha256
+/article/arducrash/*
+!/article/arducrash/*.py
+/article/ardulogs/*
+!/article/ardulogs/*.py
+/article/input/ext_index.csv
+/article/input/rejected.json
